@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "DKV 3",
+    "slug": "dkv3-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#4f46e5",
+    "android": {
+      "package": "com.dkv3.kelas",
+      "versionCode": 1,
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
